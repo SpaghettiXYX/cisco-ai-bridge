@@ -1,0 +1,11 @@
+node_modules
+dist
+release
+.DS_Store
+*.log
+.env
+.env.local
+.trae/relay-host.runtime.json
+.trae/relay-host.runtime.json.*.tmp
+.trae/relay-host.notifications.json
+.trae/documents/

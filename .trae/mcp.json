@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "relay-host": {
+      "command": "node",
+      "args": [
+        "${workspaceFolder}/electron/mcp-server.cjs"
+      ],
+      "env": {
+        "RELAY_HOST_RUNTIME_FILE": "${workspaceFolder}/.trae/relay-host.runtime.json"
+      }
+    }
+  }
+}
